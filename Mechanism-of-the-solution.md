@@ -24,8 +24,8 @@ com.package.testClass5#testMethodE
 ```
 
 # Parallel execution of shell scripts: 
-A [shell script](https://github.com/blink22/android-testing/blob/master/firebase-run-tests-concurrently.sh) which uses this printed file as an input:
-* Prepares the input to match the specified format of the command.
+A [shell script](https://github.com/blink22/android-testing/blob/master/firebase-run-tests-concurrently.sh) which uses the file containing tests, outputted by the annotation processor, as an input:
+* Prepares the tests names to match the specified format of the command.
 * Finds the number of available parallel jobs on the machine.
 * Divides the number of tests by the number of jobs.
 * Triggers parallel [runs](https://github.com/blink22/android-testing/blob/master/firebase-run-test.sh) to Firebase
